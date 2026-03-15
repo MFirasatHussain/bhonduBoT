@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BhonduBot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-wrapper">
+    <header class="chat-header">
+      <span class="header-title">BhonduBot</span>
+      <span class="header-model">tinyllama</span>
+    </header>
+
+    <div class="chat-messages" id="chat-messages">
+      <div class="message assistant">
+        <div class="bubble">Hi! How can I help you today?</div>
+      </div>
+    </div>
+
+    <div class="chat-input-bar">
+      <textarea
+        id="user-input"
+        placeholder="Type a message..."
+        rows="1"
+        autocomplete="off"
+        spellcheck="true"
+      ></textarea>
+      <button id="send-btn" aria-label="Send">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
